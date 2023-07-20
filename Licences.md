@@ -26,6 +26,7 @@ FileManagerSphere é Software Livre: Você pode usar, estudar, compartilhar e me
 | Nome da Biblioteca | Autor(es)              | Licença |
 | ----------------- | ---------------------- | ------- |
 | [MaterialFiles](https://github.com/zhanghai/MaterialFiles) | [Hai Zhang](https://github.com/zhanghai) | GPLv3  |
+| [AppManager](https://github.com/MuntashirAkon/AppManager) | [Muntashir Al-Islam](https://github.com/MuntashirAkon/AppManager) | GPLv3  |
 | [Auxio](https://github.com/OxygenCobalt/Auxio) | [Alexander Capehart](https://github.com/OxygenCobalt) | GPLv3  |
 
 
