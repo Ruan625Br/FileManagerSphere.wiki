@@ -20,6 +20,7 @@ FileManagerSphere é Software Livre: Você pode usar, estudar, compartilhar e me
 | [Apache Commons IO](https://commons.apache.org/proper/commons-io/) | [Apache Commons](https://commons.apache.org/) | Biblioteca de I/O         | Apache-2,0 |
 | [SevenZipJBinding](https://sevenzipjbinding.sourceforge.io/)     | [SevenZipJBinding](https://sevenzipjbinding.sourceforge.io/) | Manipulação de arquivos 7z   | LGPLv3      |
 | [Gson](https://github.com/google/gson)                             | [Google](https://github.com/google)   | Serialização JSON               | Apache-2,0 |
+| [Media3 Exoplayer](https://github.com/google/ExoPlayer) |||
 
 ## Principais fontes de código
 
